@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Palm Whiteboard</string>
+    <string name="pen">畫筆</string>
+    <string name="eraser">橡皮擦</string>
+    <string name="undo">復原</string>
+    <string name="clear">清除畫布</string>
+    <string name="save">儲存圖片</string>
+    <string name="eraser_size">擦除大小</string>
+    <string name="palm_erasing">手掌擦除中…</string>
+    <string name="cleared">畫布已清除</string>
+    <string name="saved">已儲存到相簿</string>
+    <string name="save_failed">儲存失敗</string>
+</resources>

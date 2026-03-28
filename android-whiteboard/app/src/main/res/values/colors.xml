@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="toolbar_bg">#FF1E1E2E</color>  <!-- dark navy sidebar -->
+    <color name="on_toolbar">#FFD0D0D0</color>
+    <color name="tool_selected">#FF4FC3F7</color>
+    <color name="tool_ripple">#33FFFFFF</color>
+    <color name="swatch_border">#44FFFFFF</color>
+    <color name="palm_badge_bg">#CCFF5252</color>
+</resources>
